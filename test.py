@@ -3,8 +3,8 @@ import requests
 url = "http://localhost:11434/api/generate"
 
 payload = {
-    "model": "qwen3.5:4b",
-    "prompt": "Explain neural networks",
+    "model": "qwen2.5:3b-instruct",
+    "prompt": "Explain even numbers",
     "stream": False
 }
 
